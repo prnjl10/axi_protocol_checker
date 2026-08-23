@@ -1,8 +1,8 @@
 # AXI4-Lite Protocol Compliance Checker (PYNQ-Z2)
 
-> A synthesizable, non-intrusive AXI4 protocol checker that monitors a live bus in
+> A synthesizable, non-intrusive AXI4-Lie protocol checker that monitors a live bus in
 > FPGA fabric, classifies and timestamps violations, and streams protocol health to
-> a Jupyter dashboard on the Zynq PS.
+> a Jupyter dashboard on the Zynq PS. Also validated against real Vivado AXI checker IP.
 
 ![status](https://img.shields.io/badge/v1.0-working%20on%20hardware-brightgreen)
 ![platform](https://img.shields.io/badge/platform-PYNQ--Z2%20(Zynq--7020)-blue)
